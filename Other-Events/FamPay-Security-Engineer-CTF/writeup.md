@@ -13,7 +13,7 @@ A public write-up of this same challenge set exists (<link to the original write
 
 ## Scoreboard
 
-![FamPay CTF scoreboard showing six solves for 1850 points](assets/scoreboard.png)
+![FamPay CTF scoreboard showing six solves for 1850 points](../../Assets/FamPay-Security-Engineer-CTF/scoreboard.png)
 
 | Challenge | Category | Points | Solved |
 |---|---|---|---|
