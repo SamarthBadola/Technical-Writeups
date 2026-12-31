@@ -34,7 +34,7 @@ Taken individually, none of these clues are conclusive. Together, they point to 
 
 Rather than guessing, I fed the relevant section of the conversation directly into Gemini and asked what tool was being described.
 
-![Gemini correctly identifying the tool as Gravatar](https://github.com/SamarthBadola/Technical-Writeups/blob/ddd72050998139c1ae1b2c5e26d8b4a89ba436f7/Assets/Overhead-at-Breakfast/Grav.png)
+![Gemini correctly identifying the tool as Gravatar](../../Assets/Overheard-at-Breakfast/Grav.png)
 
 The answer came back immediately: **Gravatar** — Globally Recognized Avatar. It is a free profile service tied to an email address that allows users to link verified social accounts, websites and handles. It is used widely across developer platforms, WordPress installations and comment systems, often without users realising their profile is publicly discoverable.
 
@@ -71,7 +71,7 @@ https://gravatar.com/<sha256-hash-here>
 
 Loading that URL surfaces Lambo's hidden profile.
 
-![Lambo's Gravatar profile showing the bio and prize string](https://github.com/SamarthBadola/Technical-Writeups/blob/ddd72050998139c1ae1b2c5e26d8b4a89ba436f7/Assets/Overhead-at-Breakfast/lamboProfile.png)
+![Lambo's Gravatar profile showing the bio and prize string](../../Assets/Overheard-at-Breakfast/lamboProfile.png)
 
 The profile name reads **Lambo**, location **Byte Lotus Hotel**, and the bio contains a pointed message: *"Funny thing about email hashes, they follow you places you didn't expect. Glad you found the right corner of the internet! Here is your prize:"*
 
