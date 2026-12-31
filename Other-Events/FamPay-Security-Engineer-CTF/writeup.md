@@ -9,7 +9,7 @@
 
 FamPay gave candidates for its Security Engineer Intern role a CTF of six challenges built around one Android APK, a Firebase backend, a signed API endpoint, a JWT protected web application and a public cloud instance. I solved all six across the 11th and 12th of July 2026, and the scoreboard below shows the order in which they fell. Everything in this write-up was done inside the isolated environments FamPay provided for the event. Flags, tokens, credentials and per-player values are redacted throughout.
 
-A public write-up of this same challenge set exists (<link to the original write-up>), and my route through most of the challenges was similar to the one it describes, since the hints point quite directly at the intended weakness. This document therefore concentrates on the reasoning behind each step, and on the two places where my tooling differed (covered in the next section).
+A public write-up of this same challenge set exists, and my route through most of the challenges was similar to the one it describes, since the hints point quite directly at the intended weakness. This document therefore concentrates on the reasoning behind each step, and on the two places where my tooling differed (covered in the next section).
 
 ## Scoreboard
 
